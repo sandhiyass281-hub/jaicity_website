@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaicity Developers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+  background:#f4f7fb;
+  color:#222;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.logo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid white;
+  animation:pop 1s ease;
+}
+
+nav{
+  margin-top:15px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+  font-weight:500;
+}
+
+/* HERO */
+.hero{
+  padding:70px 20px;
+  text-align:center;
+  background:white;
+}
+
+.hero h2{
+  font-size:30px;
+}
+
+/* SECTIONS */
+section{padding:60px 20px;}
+
+.title{
+  text-align:center;
+  font-size:26px;
+  margin-bottom:30px;
+  color:#2c5364;
+}
+
+.about{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+  line-height:1.8;
+}
+
+/* SERVICE BOX */
+.service-box{
+  max-width:900px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  line-height:1.9;
+}
+
+/* PROPERTY GALLERY CARDS */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:22px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.property-card{
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:.35s;
+  animation:fadeUp 1s ease;
+}
+
+.property-card:hover{
+  transform:translateY(-8px);
+}
+
+.property-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.property-content{
+  padding:18px;
+}
+
+.property-content h3{
+  color:#2c5364;
+  margin-bottom:8px;
+  font-size:18px;
+}
+
+.property-content p{
+  font-size:14px;
+  line-height:1.6;
+  opacity:.9;
+}
+
+/* FORM */
+form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+input,textarea{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+button.submit{
+  background:#2c5364;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* FOOTER */
+footer{
+  background:#203a43;
+  color:white;
+  text-align:center;
+  padding:30px 20px;
+  line-height:1.8;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:18px;
+  right:18px;
+  background:#25d366;
+  color:white;
+  padding:14px 16px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+}
+
+/* ANIMATION */
+@keyframes pop{
+  from{transform:scale(0);}
+  to{transform:scale(1);}
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .hero h2{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.jpg" class="logo">
+  <h1>JAICITY DEVELOPERS</h1>
+  <p>Land • Home • Villa • Property Sales</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Properties</a>
+    <a href="#contact">Enquiry</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Trusted Real Estate & Property Developers</h2>
+</div>
+
+<section id="about">
+  <h2 class="title">About Us</h2>
+  <div class="about">
+    Jaicity Developers provides verified land, plots, homes and villa projects.
+    We ensure legal clarity, prime locations and secure property transactions.
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="title">Our Property Services</h2>
+  <div class="service-box">
+    ✔ Land & Plot Sales  
+    ✔ Ready Homes & Villas  
+    ✔ Layout Development  
+    ✔ Legal & Registration Support  
+    ✔ Property Investment Guidance  
+    ✔ Site Visit Arrangement
+  </div>
+</section>
+
+<!-- ✅ UPDATED PROPERTY GALLERY WITH CONTENT -->
+<section id="gallery">
+  <h2 class="title">Featured Properties</h2>
+
+  <div class="gallery">
+
+    <div class="property-card">
+      <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa">
+      <div class="property-content">
+        <h3>Residential Plot</h3>
+        <p>DTCP approved plots in prime developing area with road access and water facility.</p>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <div class="property-content">
+        <h3>Ready Home</h3>
+        <p>Ready to move 2BHK home with modern design and clear documents.</p>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6">
+      <div class="property-content">
+        <h3>Luxury Villa</h3>
+        <p>Premium villa project with gated community and full amenities.</p>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c">
+      <div class="property-content">
+        <h3>Investment Land</h3>
+        <p>High-growth investment land suitable for future development.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">Send Enquiry</h2>
+
+  <form onsubmit="return submitForm()">
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Your Requirement"></textarea>
+    <button class="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  <strong>JAICITY DEVELOPERS</strong><br>
+  📍 Shanmuga Nagar, Thirukanurpatti,<br>
+  Tamil Nadu – 613303<br><br>
+  📞 +91 63695 33593<br>
+  © 2026 All Rights Reserved
+</footer>
+
+<a class="whatsapp" href="https://wa.me/916369533593">💬</a>
+
+<script>
+document.querySelectorAll("nav a").forEach(a=>{
+  a.onclick=e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute("href"))
+      .scrollIntoView({behavior:"smooth"});
+  }
+});
+
+function submitForm(){
+  alert("Enquiry submitted successfully!");
+  return false;
+}
+</script>
+
+</body>
+</html>
